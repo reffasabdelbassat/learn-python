@@ -6,6 +6,15 @@ print("4. Divide")
 print("0. Exit")
 choice = input("Choose an option: ")
 print("You chose:", choice)
+
+while True:
+    show_menu()
+    choice = input("Choose an option: ").strip()
+
+    if choice == "0":
+        print("Goodbye!")
+        break
+     
 def show_menu():
     print("1. Add")
     print("2. Subtract")
